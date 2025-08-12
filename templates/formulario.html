@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Contactanos</h1>
+    <!--
+    {% csrf_token %} es un tipo de etiqueta especial de django que protege los formularios
+    -->
+    <form action="/contacto/" method="post"> {% csrf_token %}
+        <p>Asunto: <input type="text" name="asunto"></p>
+        <p>Email: <input type="text" name="email"></p>
+        <p>Mensaje: <textarea type="text" name="mensaje" rows="15" cols="45"></textarea></p>
+        <button type="submit">Enviar</button>
+
+    </form>
+</body>
+</html>
